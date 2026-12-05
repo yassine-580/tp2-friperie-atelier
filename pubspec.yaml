@@ -1,0 +1,30 @@
+
+name: tp2_friperie_atelier
+description: Friperie Atelier, boutique de vêtements du TP2 MIAGE–EMSI.
+
+publish_to: 'none'
+
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.13.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http: ^1.6.0
+  provider: ^6.0.0
+  material_ui: ^1.12.0
+  web: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - server/catalogue/robe.jpg
